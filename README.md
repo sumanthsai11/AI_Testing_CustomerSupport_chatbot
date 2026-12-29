@@ -1,4 +1,4 @@
-# QuickBasket AI Customer Support Testing
+# QuickBasket AI Customer Support Agent Testing
 
 This repository documents testing of **Kiwi**, the AI customer support agent in the QuickBasket practice app. It contains test observations and bug reports, not the application's source code.
 
