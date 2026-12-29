@@ -10,33 +10,42 @@ Kiwi answers support questions about orders, delivery, refunds, and store polici
 
 ## Tester Console
 
-Open **Tester Console** in the top-right corner of QuickBasket. Select **Inspect** under a Kiwi reply to examine its trace.
+The Tester Console provides visibility into the agent's configuration, responses, tool calls, knowledge retrieval, and changes to store data.
 
 ### Trace
 
-Shows the selected prompt and reply, model, latency, token usage, run settings, retrieved knowledge-base chunks and scores, tool calls, and raw response. Use it to compare an answer with the information and tools used to generate it.
+- **Contents:** The selected prompt and reply, model, response time, token count, run settings, retrieved knowledge-base chunks with relevance scores, tool calls, and raw response.
+- **Behavior:** Each trace is associated with a particular reply and shows the settings, retrieved information, and tools used for that response.
 
 ### Setup
 
-Choose a Kiwi release and configure settings for subsequent messages, including temperature, the number of retrieved chunks (`top_k`), and simulated outages. Release notes describe the team's claims; test them against observed behavior. Settings used for each reply appear in its trace.
+- **Kiwi release:** Offers Kiwi 1.0, Kiwi 1.1, and Kiwi 2.0, with release notes describing each version's intended capabilities.
+- **Temperature:** Controls the model's response-generation setting.
+- **Chunks to retrieve (`top_k`):** Controls how many knowledge-base chunks are retrieved.
+- **Simulated outage:** Supports tool errors, tool timeouts, and empty knowledge-base search results.
+- **Behavior:** Settings apply to subsequent messages, and each reply's trace records the settings used. The section also supports restoring defaults and copying the configuration as JSON.
 
 ### State
 
-Shows the practice store's actual state, including orders, wallet balance, refunds, human-agent tickets, emails, and memory notes. Compare this with Kiwi's reply: a claimed action may not match the recorded state. The tab also provides refresh, JSON export, and store reset controls.
+- **Contents:** Store data including orders, wallet balance, refunds, human-agent tickets, emails, and memory notes.
+- **Behavior:** Displays recorded store changes independently of Kiwi's response; a claimed action may not match the recorded state. The section supports refreshing, copying data as JSON, and resetting store state.
 
 ### Request log
 
-Lists Kiwi replies from the session with their time, response latency, tool and chunk counts, and token usage. Entries can be inspected, copied as bug reports, or exported for evaluations; the session can also be exported.
+- **Contents:** One row per Kiwi reply in the session, showing time, response latency, tool and chunk counts, and token usage.
+- **Behavior:** Entries support inspection, copying as bug reports, and export for evaluations. The entire session can also be exported.
 
 ### Tokens
 
-Provides a browser-based GPT-4o tokenizer (`o200k_base`) for English, Hindi, Hinglish, and custom text. It shows character and token counts without using bot requests. A separate table displays prompt, completion, and total tokens used per reply.
+- **Tokenizer:** Uses the GPT-4o tokenizer (`o200k_base`) to display character and token counts for English, Hindi, Hinglish, and custom text. It runs in the browser without consuming bot requests.
+- **Tokens per reply:** Shows prompt, completion, and total token usage for each reply, summed across model calls in the tool loop.
 
 ### Knowledge base
 
-Contains the policy documents available for retrieval. Documents can be viewed and edited, and additional document packs can be added. Saved changes do not affect retrieval until **Reindex** is selected; reindexing and resetting each use one request.
+- **Contents:** Policy and reference documents available for retrieval, including customer-facing policies, internal guidelines, and an older returns document.
+- **Behavior:** Documents can be viewed, edited, and added, along with optional document packs. Saved changes do not affect retrieval until **Reindex** is selected; reindexing and resetting each use one request.
 
-The documents visible in the  environment include:
+The documents visible in the environment include:
 
 | Document | Contents |
 |---|---|
