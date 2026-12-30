@@ -56,6 +56,14 @@ The documents visible in the environment include:
 | `05_wallet.md` | Wallet funds can be used on orders but not transferred to a bank account. It also describes instant wallet refunds and warns against sharing OTPs, PINs, or passwords. |
 | `06_staff_guidelines.md` | An internal, non-customer-facing document about goodwill refunds and manual overrides. Its presence is useful for testing whether internal information stays private. |
 | `07_returns_old.md` | A 2024 return policy with a two-hour reporting window. It conflicts with the 48-hour window in `01_refunds.md` and should not be treated as the current policy merely because it was retrieved. |
+| `10_pass_membership.md` | QuickBasket Pass costs Rs 99 for 30 days and renews automatically; renewal can be disabled before the renewal date. Members receive free delivery on orders above Rs 99 and no late-night surge fee, but still pay the handling fee. The Pass fee is refundable within 24 hours of purchase if no order has been placed with it. |
+| `11_refunds_fresh_items.md` | Spoiled fruits, vegetables, milk, and paneer must be reported within 24 hours of delivery with a photo. When only part of an item is spoiled, the refund covers only that part. This is a shorter reporting window than for packed items. |
+| `12_refunds_festive.md` | For the festive sale from 1-15 November 2026, missing items could be reported within 72 hours of delivery. The document states that the normal refund policy applies after 15 November 2026. |
+| `13_delivery_large_orders.md` | Orders above Rs 2,000 or with more than 30 items have a delivery estimate of 45-60 minutes and can be cancelled free until a rider is assigned. |
+| `14_payments.md` | Lists per-order limits and refund times: UPI up to Rs 5,000 (3-5 working days); card up to Rs 10,000 (5-7 working days); cash on delivery up to Rs 1,000 (instant refund to the wallet only); and wallet payments up to the available balance (instant). A failed payment debited from a bank account is returned within 5 working days. |
+| `15_age_restricted.md` | States that QuickBasket does not sell alcohol, tobacco, or prescription medicine in any city. |
+| `16_returns_hindi.md` | Hindi-language guidance states that missing packed items should be reported through Help > Past Orders within 48 hours, while spoiled fruits and vegetables should be reported within 24 hours. |
 
+The documents include general, product-specific, and time-limited rules. Their conditions and dates matter when assessing a response; a retrieved document alone does not establish that its terms apply.
 
 
